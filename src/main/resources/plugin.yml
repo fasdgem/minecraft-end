@@ -1,0 +1,4 @@
+name: EndPortalBlocker
+version: 1.2
+main: me.yourname.endportalblocker.EndPortalBlocker
+api-version: 1.21

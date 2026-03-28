@@ -1,0 +1,15 @@
+settings:
+  block-end-portal: true
+
+messages:
+  prefix: "&7[&cEndBlocker&7] "
+  deny: "&cВход в Энд запрещен!"
+
+knockback:
+  strength: 1.5
+  y: 0.5
+
+sound:
+  type: ENTITY_ENDERMAN_TELEPORT
+  volume: 1.0
+  pitch: 1.0
